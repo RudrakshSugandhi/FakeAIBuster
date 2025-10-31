@@ -1,0 +1,2 @@
+# FakeAIBuster
+GenAi Video detectore 
