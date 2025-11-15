@@ -5,34 +5,51 @@ __pycache__/
 *.egg-info/
 .eggs/
 *.egg
+*.pyc
+*.pyo
+*.pyd
 
 # Virtual environment
 fake_env/
+venv/
+env/
 
-# VS Code
+# IDE
 .vscode/
-
-# GitHub config
-.github/
+.idea/
+*.swp
+*.swo
+*~
 
 # macOS
 .DS_Store
+.AppleDouble
+.LSOverride
 
-# Model / weights
+# Model weights and data
 *.h5
 *.pth
 *.pt
-
-# Data
+*.onnx
+models/weights/
 data/
-*.csv
+datasets/
 
 # Hugging Face cache
 .hf/
+huggingface/
 
 # Environment files
 .env
+.env.local
 
-# Logs
+# Logs and temporary files
 logs/
 *.log
+temp/
+tmp/
+.pytest_cache/
+.coverage
+
+# OS
+Thumbs.db
