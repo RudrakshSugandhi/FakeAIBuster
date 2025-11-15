@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+.eggs/
+*.egg
+
+# Virtual environment
+fake_env/
+
+# VS Code
+.vscode/
+
+# GitHub config
+.github/
+
+# macOS
+.DS_Store
+
+# Model / weights
+*.h5
+*.pth
+*.pt
+
+# Data
+data/
+*.csv
+
+# Hugging Face cache
+.hf/
+
+# Environment files
+.env
+
+# Logs
+logs/
+*.log
